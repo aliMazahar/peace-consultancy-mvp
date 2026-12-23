@@ -7,6 +7,7 @@ export type DomainId =
   | 'hr'
   | 'tax'
   | 'realestate'
+  | 'legal'
   | 'contact';
 
 export interface ServiceOffering {

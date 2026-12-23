@@ -314,8 +314,47 @@ export const DOMAINS: DomainConfig[] = [
     processSteps: ['Requirement & budget brief', 'Verified property tours', 'Legal & price due diligence', 'Registration & handover'],
   },
   {
+    id: 'legal',
+    tabLabel: '9. Legal Advisory',
+    title: 'Legal Advisory and Support',
+    tagline: 'Expert legal guidance, contract review, compliance, and dispute resolution.',
+    description:
+      'Comprehensive legal support covering contract drafting, regulatory compliance, corporate structuring, and litigation assistance—backed by experienced legal professionals.',
+    iconName: 'Briefcase',
+    accentColor: 'bg-purple-700',
+    metrics: [
+      { label: 'Cases Handled', value: '400+' },
+      { label: 'Compliance Success', value: '99.2%' },
+      { label: 'Avg. Resolution', value: '15-30 days' },
+    ],
+    offerings: [
+      {
+        id: 'leg-1',
+        title: 'Contract Drafting & Review',
+        summary: 'Expert drafting and review of commercial contracts, NDAs, employment agreements, and vendor agreements.',
+        highlights: ['Clause-by-clause review', 'Risk assessment', 'Amendment & negotiation support'],
+        typicalTurnaround: '3–5 business days',
+      },
+      {
+        id: 'leg-2',
+        title: 'Corporate Compliance & Structuring',
+        summary: 'Business entity formation, compliance audits, governance policies, and regulatory filings.',
+        highlights: ['Company registration & registration', 'Policy framework setup', 'Board resolutions & minutes'],
+        typicalTurnaround: '1–2 weeks',
+      },
+      {
+        id: 'leg-3',
+        title: 'Dispute Resolution & Litigation Support',
+        summary: 'Legal representation, notice drafting, arbitration, and litigation support for business disputes.',
+        highlights: ['Demand letters & legal notices', 'Arbitration coordination', 'Court representation'],
+        typicalTurnaround: '2–4 weeks initial brief',
+      },
+    ],
+    processSteps: ['Legal requirement intake', 'Document & case analysis', 'Strategy & draft delivery', 'Revisions & finalization'],
+  },
+  {
     id: 'contact',
-    tabLabel: '9. Reach Out to Us',
+    tabLabel: '10. Reach Out to Us',
     title: 'Reach Out to Us',
     tagline: 'Request a tailored quote or connect directly with our advisory desk.',
     description:
