@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Check, X, Plus, Trash2 } from 'lucide-react';
+import { Check, Plus, Trash2 } from 'lucide-react';
 import { dataService } from '../../services/dataService';
 
 interface ContactInfo {

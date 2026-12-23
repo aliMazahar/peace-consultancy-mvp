@@ -90,7 +90,7 @@ export const ContactSection: React.FC<Props> = ({ defaultDomain }) => {
               Connect on Social Media
             </h3>
             <div className="grid grid-cols-2 gap-2.5">
-              {contactInfo.socials.map((s) => (
+              {contactInfo.socials.map((s: { name: string; url: string }) => (
                 <a
                   key={s.name}
                   href={s.url}
